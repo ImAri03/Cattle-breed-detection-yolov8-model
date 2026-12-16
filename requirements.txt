@@ -1,0 +1,8 @@
+# Core runtime dependencies for offline cattle/buffalo breed detection
+ultralytics>=8.3.202,<9.0.0
+opencv-python>=4.6.0
+PyYAML>=5.3.1
+Pillow>=7.1.2
+
+# Optional: only required if re-downloading the dataset from Roboflow via notebook
+# roboflow>=1.1.0

@@ -205,3 +205,26 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Model weights and exported binaries (see models/README.md)
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Local Roboflow dataset splits and label caches
+/train/
+/valid/
+/test/
+*.cache
+
+# Local runtime directories and Ultralytics outputs
+/runs/
+/input_images/
+/output_images/
+
+# OS / miscellaneous artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
